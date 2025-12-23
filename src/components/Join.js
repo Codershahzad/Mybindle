@@ -49,7 +49,7 @@ const Join = () => {
               {/* App Store */}
               <a
                 href="#"
-                className="bg-white text-black flex items-center gap-3 px-7 py-3.5 rounded-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
+                className="bg-bggraycolor text-black flex items-center gap-3 px-7 py-3.5 rounded-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
               >
                 <svg
                   className="w-8 h-8"
