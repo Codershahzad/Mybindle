@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Mybindle/static/css/main.d4944157.css",
-    "main.js": "/Mybindle/static/js/main.8e26d2ed.js",
+    "main.js": "/Mybindle/static/js/main.60dc1b17.js",
     "static/js/453.6cc81c2a.chunk.js": "/Mybindle/static/js/453.6cc81c2a.chunk.js",
     "static/media/Hero.png": "/Mybindle/static/media/Hero.78184344bb66d6487be7.png",
     "static/media/Where2.png": "/Mybindle/static/media/Where2.2b699ecd24546bbc1403.png",
@@ -10,11 +10,11 @@
     "static/media/Be1.png": "/Mybindle/static/media/Be1.66d2d5beb5db8c0f8d51.png",
     "index.html": "/Mybindle/index.html",
     "main.d4944157.css.map": "/Mybindle/static/css/main.d4944157.css.map",
-    "main.8e26d2ed.js.map": "/Mybindle/static/js/main.8e26d2ed.js.map",
+    "main.60dc1b17.js.map": "/Mybindle/static/js/main.60dc1b17.js.map",
     "453.6cc81c2a.chunk.js.map": "/Mybindle/static/js/453.6cc81c2a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.d4944157.css",
-    "static/js/main.8e26d2ed.js"
+    "static/js/main.60dc1b17.js"
   ]
 }
