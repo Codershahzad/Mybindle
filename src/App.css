@@ -36,3 +36,10 @@
     transform: rotate(360deg);
   }
 }
+@font-face {
+  font-family: 'ITCAvantGarde';
+  /* src: url('./assets/fonts/Itcavant.otf') format('opentype'); */
+  src: url('./assets/fonts/Itcavant.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}

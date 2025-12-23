@@ -1,24 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import Header from "./components/Header";
+import Featured from "./components/Featured";
+import Hero from "./components/Hero";
+import Where from "./components/Where";
+import How from "./components/How";
+import What from "./components/What";
+import Join from "./components/Join";
+import Be from "./components/Be";
 
 function App() {
+  const [activeLang, setActiveLang] = useState("html");
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Header/>
+      <Hero/>
+      <Featured/>
+      <Where/>
+      <How/>
+      <Be/>
+      <What/>
+      <Join/>
+    </>
   );
 }
 
